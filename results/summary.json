@@ -1,0 +1,23 @@
+{
+  "source_file": "dhcp.pcapng",
+  "total_packets": 4,
+  "dns_requests_found": 0,
+  "protocols_found": [
+    "DHCP"
+  ],
+  "dhcp_sequence": [
+    "Discover",
+    "Offer",
+    "Request",
+    "ACK"
+  ],
+  "assigned_ip": "192.168.0.10",
+  "dhcp_server_id": "192.168.0.1",
+  "unique_ips": [
+    "0.0.0.0",
+    "192.168.0.1",
+    "192.168.0.10",
+    "255.255.255.255"
+  ],
+  "preliminary_conclusion": "Зафиксирован штатный DHCP-обмен Discover -> Offer -> Request -> ACK. Признаков подозрительной активности в данном дампе не обнаружено. DNS-запросы отсутствуют."
+}
